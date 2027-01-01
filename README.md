@@ -6,7 +6,7 @@ O projeto tem como objetivo organizar e facilitar o gerenciamento de tutores, an
 
 ## 🚀 Tecnologias utilizadas
 
-- Java 25
+- Java 26.0.2
 - Spring Boot 4.1.2
 - Spring Data JPA
 - MySQL
